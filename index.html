@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paarl Explorer App</title>
+    <!-- PWA: Link to the manifest file -->
+    <!-- In a real app, this would be a separate file named manifest.json -->
+    <link rel="manifest" href="data:application/json;base64,eyJpY29ucyI6W3sic2l6ZXMiOiIxOTJ4MTkyIiwidHlwZSI6ImltYWdlL3BuZyIsInNyYyI6Imh0dHBzOi8vcGxhY2Vob2xkLmNvLzE5MngxOTIvMTUyZjJmL2ZmZj8gPSAmdGV4dD1QQSIgfSx7InNpemVzIjoiNTEyeDUxMiIsInR5cGUiOiJpbWFnZS9wbmciLCJzcmMiOiJodHRwczovL3BsYWNlaG9sZC5jby81MTJ4NTEyLzE1MmYyZi9mZj8gPSAmdGV4dD1QQSIifV0sIm5hbWUiOiJQYWFybCBFeHBsb3JlciIsImRpc3BsYXkiOiJzdGFuZGxvbmUiLCJzaG9ydF9uYW1lIjoiUGFhcmwiLCJ0aGVtZV9jb2xvciI6IiMxNTJmMmYifQ==">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Custom scrollbar for better aesthetics */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9; /* Slate 100 */
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #94a3b8; /* Slate 400 */
+            border-radius: 4px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+</head>
+<body class="bg-gradient-to-br from-emerald-100 via-green-100 to-lime-100 flex items-center justify-center min-h-screen p-4">
+
+    <!-- Main application container -->
+    <div class="bg-white/80 rounded-2xl shadow-2xl overflow-hidden w-full max-w-4xl p-6 md:p-12 space-y-8">
+
+        <!-- Header Section -->
+        <header class="text-center">
+            <h1 class="text-5xl font-extrabold text-amber-700 mb-2">Discover Paarl</h1>
+            <p class="text-xl text-slate-600">A gem in the Western Cape</p>
+        </header>
+        
+        <!-- About Paarl Section -->
+        <section class="space-y-4">
+            <h2 class="text-3xl font-bold text-amber-500 border-b-2 border-slate-300 pb-2">About the City</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
+                <img src="Images2/50268060202_7b597a9c71_b.jpg" 
+                     onerror="this.src='https://placehold.co/600x400/1e293b/f1f5f9?text=Image+Not+Found';"
+                     alt="Paarl Rock and surrounding landscape" 
+                     class="w-full h-full object-cover rounded-xl shadow-lg transition-transform duration-300 hover:scale-105">
+                <p class="text-lg text-slate-700 leading-relaxed">
+                    Paarl is the third oldest town and European settlement in South Africa, and is known for its scenic beauty, majestic mountains, and world-class wine farms. Named after the huge granite rock that stands on the top of the mountain above the town (Dutch for "pearl"), it's a hub of culture, history, and adventure. It's a perfect destination for both relaxation and exploration.
+                </p>
+            </div>
+        </section>
+
+        <!-- Attractions Section -->
+        <section class="space-y-4">
+            <h2 class="text-3xl font-bold text-amber-500 border-b-2 border-slate-300 pb-2">Top Attractions</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Attraction Card 1: Afrikaanse Taalmonument -->
+                <div class="bg-slate-50 p-6 rounded-xl shadow-md transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold text-amber-500 mb-2">Afrikaanse Taalmonument</h3>
+                    <p class="text-slate-600 mb-4">A unique monument dedicated to the Afrikaans language, offering stunning views of the Paarl Valley.</p>
+                    <img src="Images2/1200px-Taalmonument_2.jpeg" 
+                         onerror="this.src='https://placehold.co/400x300/e2e8f0/334155?text=Image+Not+Found';"
+                         alt="Afrikaanse Taalmonument" 
+                         class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <!-- Attraction Card 2: Paarl Mountain Nature Reserve -->
+                <div class="bg-slate-50 p-6 rounded-xl shadow-md transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold text-amber-500 mb-2">Paarl Mountain Nature Reserve</h3>
+                    <p class="text-slate-600 mb-4">Home to the famous Paarl Rock, this reserve is ideal for hiking, picnics, and enjoying panoramic views.</p>
+                    <img src="Images2/GettyRF992553908.jpg" 
+                         onerror="this.src='https://placehold.co/400x300/e2e8f0/334155?text=Image+Not+Found';"
+                         alt="Paarl Mountain Nature Reserve" 
+                         class="w-full h-48 object-cover rounded-lg">
+                </div>
+                <!-- Attraction Card 3: Local Wine Estates -->
+                <div class="bg-slate-50 p-6 rounded-xl shadow-md transition-transform duration-300 hover:scale-105 hover:shadow-xl">
+                    <h3 class="text-2xl font-semibold text-amber-500 mb-2">Local Wine Estates</h3>
+                    <p class="text-slate-600 mb-4">Explore the world-renowned wine route with estates like Fairview and Nederburg offering tastings and tours.</p>
+                    <img src="Images2/wtdictpaarlwineroute.jpg"
+                         onerror="this.src='https://placehold.co/400x300/e2e8f0/334155?text=Image+Not+Found';"
+                         alt="Paarl Wine Estates" 
+                         class="w-full h-48 object-cover rounded-lg">
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Element Section -->
+        <section class="space-y-4 text-center">
+            <h2 class="text-3xl font-bold text-amber-500 border-b-2 border-slate-300 pb-2">Learn More</h2>
+            <p class="text-lg text-slate-700">Click the button to log a message in your console and see a simple interaction!</p>
+            <button id="learnMoreBtn" class="bg-emerald-500 text-white font-bold py-3 px-8 rounded-full shadow-lg transition-all duration-300 hover:bg-emerald-600 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-emerald-500 focus:ring-opacity-50">
+                Click Me
+            </button>
+        </section>
+    </div>
+
+    <!-- JavaScript for interactivity -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const learnMoreBtn = document.getElementById('learnMoreBtn');
+
+            // Add a click event listener to the button
+            learnMoreBtn.addEventListener('click', () => {
+                console.log('Button clicked! Paarl is a beautiful place to visit.');
+                
+                // Example of a simple message box (instead of alert)
+                const messageBox = document.createElement('div');
+                messageBox.textContent = 'Message logged to the console!';
+                messageBox.className = 'fixed bottom-4 right-4 bg-gray-800 text-white px-4 py-2 rounded-xl shadow-lg opacity-0 transition-opacity duration-500';
+                document.body.appendChild(messageBox);
+                
+                // Animate the message box
+                setTimeout(() => {
+                    messageBox.style.opacity = '1';
+                }, 10);
+                setTimeout(() => {
+                    messageBox.style.opacity = '0';
+                }, 2000);
+                setTimeout(() => {
+                    messageBox.remove();
+                }, 2500);
+            });
+        });
+
+        // PWA: Service Worker registration and logic
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                // The service worker code as a string to create a Blob from
+                const serviceWorkerCode = `
+                    const CACHE_NAME = 'paarl-explorer-v1';
+                    const urlsToCache = [
+                        '/',
+                        '/index.html',
+                        'https://cdn.tailwindcss.com',
+                        'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap'
+                    ];
+
+                    // Install event: caches the core app shell
+                    self.addEventListener('install', event => {
+                        event.waitUntil(
+                            caches.open(CACHE_NAME)
+                                .then(cache => {
+                                    console.log('Opened cache');
+                                    return cache.addAll(urlsToCache);
+                                })
+                        );
+                    });
+
+                    // Fetch event: serves cached content if available
+                    self.addEventListener('fetch', event => {
+                        event.respondWith(
+                            caches.match(event.request)
+                                .then(response => {
+                                    // Cache hit - return response
+                                    if (response) {
+                                        return response;
+                                    }
+                                    return fetch(event.request);
+                                })
+                        );
+                    });
+
+                    // Activate event: deletes old caches
+                    self.addEventListener('activate', event => {
+                        const cacheWhitelist = [CACHE_NAME];
+                        event.waitUntil(
+                            caches.keys().then(cacheNames => {
+                                return Promise.all(
+                                    cacheNames.map(cacheName => {
+                                        if (cacheWhitelist.indexOf(cacheName) === -1) {
+                                            return caches.delete(cacheName);
+                                        }
+                                    })
+                                );
+                            })
+                        );
+                    });
+                `;
+
+                // Create a Blob from the service worker code and register it
+                const blob = new Blob([serviceWorkerCode], { type: 'application/javascript' });
+                const swUrl = URL.createObjectURL(blob);
+                
+                navigator.serviceWorker.register(swUrl)
+                    .then(registration => {
+                        console.log('Service Worker registered with scope:', registration.scope);
+                    })
+                    .catch(err => {
+                        console.error('Service Worker registration failed:', err);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
